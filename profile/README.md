@@ -13,16 +13,16 @@ Plugs additively into your existing Claude Code, OpenCode, or Antigravity setup 
 
 | Tool | Package | Purpose |
 | :--- | :--- | :--- |
-| [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | `@cmoniq/cmoniq-rizzstructions` | Just-in-time agent instructions, playbooks, and craft domains |
-| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | `@cmoniq/cmoniq-rattorney` | Request contracts, task tracking, memories, and safe worktree landing |
-| [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | `@cmoniq/cmoniq-tracehound` | Read-only unified session & cross-tool trace inspector |
-| [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | `@cmoniq/cmoniq-squirrelevant` | Cache-aware context pruning proxy |
-| [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | `@cmoniq/cmoniq-reqcoon` | Local-first requirement traceability and drift detection |
-| [reqoncile](https://github.com/cmoniq/cmoniq-reqoncile) | `@cmoniq/cmoniq-reqoncile` | LLM-assisted requirement-to-implementation audit engine |
-| [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | `@cmoniq/cmoniq-reqflect` | Requirement reflection and specification refinement CLI |
-| [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | `@cmoniq/cmoniq-quotapus` | Multi-provider AI coding quota tracker and budget planner |
-| [taskybara](https://github.com/cmoniq/cmoniq-taskybara) | `@cmoniq/cmoniq-taskybara` | Unattended overnight batch runner for coding agents |
-| [benchhound](https://github.com/cmoniq/cmoniq-benchhound) | `@cmoniq/cmoniq-benchhound` | Repeatable agent workflow benchmarking harness |
+| [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | `cmoniq-rizzstructions` | Just-in-time agent instructions, playbooks, and craft domains |
+| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | `cmoniq-rattorney` | Request contracts, task tracking, memories, and safe worktree landing |
+| [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | `cmoniq-tracehound` | Read-only unified session & cross-tool trace inspector |
+| [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | `cmoniq-squirrelevant` | Cache-aware context pruning proxy |
+| [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | `cmoniq-reqcoon` | Local-first requirement traceability and drift detection |
+| [reqoncile](https://github.com/cmoniq/cmoniq-reqoncile) | `cmoniq-reqoncile` | LLM-assisted requirement-to-implementation audit engine |
+| [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | `cmoniq-reqflect` | Requirement reflection and specification refinement CLI |
+| [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | `cmoniq-quotapus` | Multi-provider AI coding quota tracker and budget planner |
+| [taskybara](https://github.com/cmoniq/cmoniq-taskybara) | `cmoniq-taskybara` | Unattended overnight batch runner for coding agents |
+| [benchhound](https://github.com/cmoniq/cmoniq-benchhound) | `cmoniq-benchhound` | Repeatable agent workflow benchmarking harness |
 
 ## How They Cooperate (rizzstructions + rattorney + tracehound)
 
@@ -35,12 +35,12 @@ Plugs additively into your existing Claude Code, OpenCode, or Antigravity setup 
 
 | Library | Package | Purpose |
 | :--- | :--- | :--- |
-| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | `@cmoniq/cmoniq-logging` | Structured archive logger and parser shared across Cmoniq CLIs |
-| [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | `@cmoniq/cmoniq-config` | Canonical JSON config and installed-tools manifest helper |
-| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | `@cmoniq/cmoniq-ide-adapter` | Normalizes hooks and tool events across Claude Code, OpenCode, and Antigravity |
-| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | `@cmoniq/cmoniq-lockodile` | Local secret storage and keychain abstraction |
-| [redactor](https://github.com/cmoniq/cmoniq-redactor) | `@cmoniq/cmoniq-redactor` | Deterministic PII and secret scrubbing library |
-| [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | `@cmoniq/cmoniq-rizzler` | Single-source rizzdeck compiler for native IDE skills and rizzplays |
+| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | `cmoniq-logging` | Structured archive logger and parser shared across Cmoniq CLIs |
+| [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | `cmoniq-config` | Canonical JSON config and installed-tools manifest helper |
+| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | `cmoniq-ide-adapter` | Normalizes hooks and tool events across Claude Code, OpenCode, and Antigravity |
+| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | `cmoniq-lockodile` | Local secret storage and keychain abstraction |
+| [redactor](https://github.com/cmoniq/cmoniq-redactor) | `cmoniq-redactor` | Deterministic PII and secret scrubbing library |
+| [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | `cmoniq-rizzler` | Single-source rizzdeck compiler for native IDE skills and rizzplays |
 
 ## Zero-Friction Lifecycle
 
