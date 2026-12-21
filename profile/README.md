@@ -1,9 +1,9 @@
 <!-- generated: readmeerkat hub -->
 # Cmoniq
 
-**Modular AI coding tools. Zero setup friction.**
+**Did your agent build what you asked for? Zero setup friction.**
 
-Plugs additively into your existing Claude Code, OpenCode, or Antigravity setup — self-updating, self-checking, and cleanly removable in one command.
+Follow one request from your first prompt to the tests that prove it works.
 
 - Website: https://cmoniq.dev
 - Organization: https://github.com/cmoniq
@@ -14,15 +14,15 @@ Plugs additively into your existing Claude Code, OpenCode, or Antigravity setup 
 | Tool | Package | Purpose |
 | :--- | :--- | :--- |
 | [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | `@cmoniq/cmoniq-rizzstructions` | Just-in-time agent instructions, playbooks, and craft domains |
-| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | `@cmoniq/cmoniq-rattorney` | Request contracts, task tracking, memories, and safe worktree landing |
+| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | `@cmoniq/cmoniq-rattorney` | Request contracts, tasks, memories, and worktree landing |
 | [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | `@cmoniq/cmoniq-tracehound` | Read-only unified session & cross-tool trace inspector |
 | [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | `@cmoniq/cmoniq-squirrelevant` | Cache-aware context pruning proxy |
 | [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | `@cmoniq/cmoniq-reqcoon` | Local-first requirement traceability and drift detection |
 | [reqoncile](https://github.com/cmoniq/cmoniq-reqoncile) | `@cmoniq/cmoniq-reqoncile` | LLM-assisted requirement-to-implementation audit engine |
-| [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | `@cmoniq/cmoniq-reqflect` | Requirement reflection and specification refinement CLI |
-| [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | `@cmoniq/cmoniq-quotapus` | Multi-provider AI coding quota tracker and budget planner |
+| [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | `@cmoniq/cmoniq-reqflect` | In-context requirement lookup, human review, and proposal handoff |
+| [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | `@cmoniq/cmoniq-quotapus` | Use every drop of your AI subscription room |
 | [taskybara](https://github.com/cmoniq/cmoniq-taskybara) | `@cmoniq/cmoniq-taskybara` | Unattended overnight batch runner for coding agents |
-| [benchhound](https://github.com/cmoniq/cmoniq-benchhound) | `@cmoniq/cmoniq-benchhound` | Repeatable agent workflow benchmarking harness |
+| [benchhound](https://github.com/cmoniq/cmoniq-benchhound) | `@cmoniq/cmoniq-benchhound` | Offline verification for a word-count coding exercise |
 
 ## How They Cooperate (rizzstructions + rattorney + tracehound)
 
@@ -37,15 +37,15 @@ Plugs additively into your existing Claude Code, OpenCode, or Antigravity setup 
 | :--- | :--- | :--- |
 | [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | `@cmoniq/cmoniq-logging` | Structured archive logger and parser shared across Cmoniq CLIs |
 | [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | `@cmoniq/cmoniq-config` | Canonical JSON config and installed-tools manifest helper |
-| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | `@cmoniq/cmoniq-ide-adapter` | Normalizes hooks and tool events across Claude Code, OpenCode, and Antigravity |
-| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | `@cmoniq/cmoniq-lockodile` | Local secret storage and keychain abstraction |
-| [redactor](https://github.com/cmoniq/cmoniq-redactor) | `@cmoniq/cmoniq-redactor` | Deterministic PII and secret scrubbing library |
+| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | `@cmoniq/cmoniq-ide-adapter` | Unified hook events, actions, and settings adapter for agentic IDEs |
+| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | `@cmoniq/cmoniq-lockodile` | Zero-dependency secret resolver for op://, sops://, env://, and file:// references |
+| [redactor](https://github.com/cmoniq/cmoniq-redactor) | `@cmoniq/cmoniq-redactor` | Deterministic secret and personal-data redaction engine and rule set |
 | [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | `@cmoniq/cmoniq-rizzler` | Single-source rizzdeck compiler for native IDE skills and rizzplays |
 
 ## Zero-Friction Lifecycle
 
-- **Seamless integration:** Additive hooks beside your current Claude Code, OpenCode, or Antigravity setup. Never overwrites your IDE configs or disables native features.
-- **Effortless maintenance:** One-command init --yes, update, and doctor --json keep every tool verified and current without hand-edited config sprawl.
-- **One-command uninstall:** <tool> uninstall cleanly removes hooks, restores reversible proxy settings, and leaves your exact prior IDE state intact. Zero lock-in.
+- **Seamless integration:** Keep using Claude Code or OpenCode. Before connecting, squirrelevant saves your current settings.
+- **Effortless maintenance:** Run squirrelevant doctor to check your connection. Update with npm when you’re ready.
+- **One-command uninstall:** Run squirrelevant uninstall to reconnect your editor the way it was. Your saved settings stay on disk.
 
 <!-- /generated -->
