@@ -121,8 +121,12 @@ runs:
 
         INSTALLED=0
         for attempt in $(seq 1 36); do
+          # Clear the disposable cache on every attempt and force online
+          # revalidation: npm async publishes (HTTP 202) can otherwise leave
+          # attempt 1's pre-publish packument cached for the entire retry loop.
+          rm -rf "${SMOKE_ROOT}/cache"
           if npm_config_prefix="$PREFIX" npm_config_cache="${SMOKE_ROOT}/cache" \
-            npm install -g "${PKG_NAME}@${PKG_VERSION}" --registry "$REGISTRY"; then
+            npm install -g "${PKG_NAME}@${PKG_VERSION}" --registry "$REGISTRY" --prefer-online; then
             INSTALLED=1
             break
           fi
