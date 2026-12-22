@@ -13,10 +13,10 @@ Follow one request from your first prompt to the tests that prove it works.
 
 | Tool | Package | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | [`@cmoniq/cmoniq-rizzstructions`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzstructions) | Published (`v0.6.1`) | Just-in-time agent instructions, playbooks, and craft domains |
-| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | [`@cmoniq/cmoniq-rattorney`](https://www.npmjs.com/package/@cmoniq/cmoniq-rattorney) | Published (`v0.3.2`) | Request contracts, tasks, memories, and worktree landing |
+| [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | [`@cmoniq/cmoniq-rizzstructions`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzstructions) | Published (`v0.6.2`) | Just-in-time agent instructions, playbooks, and craft domains |
+| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | [`@cmoniq/cmoniq-rattorney`](https://www.npmjs.com/package/@cmoniq/cmoniq-rattorney) | Published (`v0.3.3`) | Request contracts, tasks, memories, and worktree landing |
 | [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | [`@cmoniq/cmoniq-tracehound`](https://www.npmjs.com/package/@cmoniq/cmoniq-tracehound) | Published (`v0.3.0`) | Read-only unified session & cross-tool trace inspector |
-| [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | [`@cmoniq/cmoniq-squirrelevant`](https://www.npmjs.com/package/@cmoniq/cmoniq-squirrelevant) | Published (`v0.2.1`) | Cache-aware context pruning proxy |
+| [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | [`@cmoniq/cmoniq-squirrelevant`](https://www.npmjs.com/package/@cmoniq/cmoniq-squirrelevant) | Published (`v0.2.2`) | Cache-aware context pruning proxy |
 | [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | [`@cmoniq/cmoniq-reqcoon`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqcoon) | Published (`v0.3.0`) | Local-first requirement traceability and drift detection |
 | reqoncile | `@cmoniq/cmoniq-reqoncile` | Cmoniq Pro — coming soon | LLM-assisted requirement-to-implementation audit engine |
 | [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | [`@cmoniq/cmoniq-reqflect`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqflect) | Published (`v0.2.1`) | In-context requirement lookup, human review, and proposal handoff |
@@ -39,9 +39,9 @@ Follow one request from your first prompt to the tests that prove it works.
 
 | Library | Package | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.4.0`) | Structured archive logger and parser shared across Cmoniq CLIs |
+| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.5.0`) | Structured archive logger and parser shared across Cmoniq CLIs |
 | [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | [`@cmoniq/cmoniq-config`](https://www.npmjs.com/package/@cmoniq/cmoniq-config) | Published (`v0.2.1`) | Canonical JSON config and installed-tools manifest helper |
-| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.3.0`) | Unified hook events, actions, and settings adapter for agentic IDEs |
+| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.4.0`) | Unified hook events, actions, and settings adapter for agentic IDEs |
 | [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | [`@cmoniq/cmoniq-lockodile`](https://www.npmjs.com/package/@cmoniq/cmoniq-lockodile) | Published (`v0.2.1`) | Zero-dependency secret resolver for op://, sops://, env://, and file:// references |
 | [redactor](https://github.com/cmoniq/cmoniq-redactor) | [`@cmoniq/cmoniq-redactor`](https://www.npmjs.com/package/@cmoniq/cmoniq-redactor) | Published (`v0.2.0`) | Deterministic secret and personal-data redaction engine and rule set |
 | [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | [`@cmoniq/cmoniq-rizzler`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzler) | Published (`v0.2.1`) | Single-source rizzdeck compiler for native IDE skills and rizzplays |
