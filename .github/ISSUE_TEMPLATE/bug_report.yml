@@ -1,0 +1,38 @@
+# generated: readmeerkat community
+name: Bug report
+description: Report reproducible unexpected behaviour
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the actual behaviour and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal command sequence or input that triggers the issue.
+    validations:
+      required: true
+  - type: dropdown
+    id: ide
+    attributes:
+      label: Coding Agent / IDE
+      options:
+        - Claude Code
+        - OpenCode
+        - Antigravity
+        - Codex
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (<tool> doctor --json)
+      description: Paste tool version, OS, and non-sensitive diagnostic output.
+    validations:
+      required: false

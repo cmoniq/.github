@@ -1,0 +1,9 @@
+# generated: readmeerkat community
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & overview
+    url: https://cmoniq.eu
+    about: Browse guides, tools, and setup references for Cmoniq
+  - name: Security vulnerability disclosure
+    url: mailto:simon@cmoniq.eu
+    about: Report security issues privately instead of opening a public issue

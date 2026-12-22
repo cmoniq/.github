@@ -1,55 +1,85 @@
-<!-- generated: readmeerkat hub -->
+<!-- generated: readmeerkat org-kit -->
+<p align="center">
+  <a href="https://cmoniq.eu">
+    <img src="./assets/hero-banner.svg" alt="Cmoniq — Did your agent build what you asked for? Zero setup friction." width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cmoniq.eu"><strong>Website</strong></a> ·
+  <a href="https://cmoniq.eu/#tools"><strong>Tools</strong></a> ·
+  <a href="https://github.com/cmoniq"><strong>Repositories</strong></a> ·
+  <a href="https://github.com/cmoniq/.github/blob/main/CONTRIBUTING.md"><strong>Contributing</strong></a> ·
+  <a href="https://github.com/cmoniq/.github/blob/main/SECURITY.md"><strong>Security</strong></a>
+</p>
+
 # Cmoniq
 
 **Did your agent build what you asked for? Zero setup friction.**
 
-Follow one request from your first prompt to the tests that prove it works.
+Cmoniq’s core CLIs are free, local, open source tools. They keep your coding agent on the task you gave it and show you what it checked.
 
 - Website: https://cmoniq.eu
 - Organization: https://github.com/cmoniq
-- License: `FSL-1.1-ALv2` (100% local execution, publicly readable Fair Source)
+- License: `Apache-2.0` (free, local, open source core)
 
 ## Flagship Tools
 
 | Tool | Package | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | [`@cmoniq/cmoniq-rizzstructions`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzstructions) | Published (`v0.6.2`) | Just-in-time agent instructions, playbooks, and craft domains |
-| [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | [`@cmoniq/cmoniq-rattorney`](https://www.npmjs.com/package/@cmoniq/cmoniq-rattorney) | Published (`v0.3.3`) | Request contracts, tasks, memories, and worktree landing |
-| [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | [`@cmoniq/cmoniq-tracehound`](https://www.npmjs.com/package/@cmoniq/cmoniq-tracehound) | Published (`v0.3.0`) | Read-only unified session & cross-tool trace inspector |
-| [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | [`@cmoniq/cmoniq-squirrelevant`](https://www.npmjs.com/package/@cmoniq/cmoniq-squirrelevant) | Published (`v0.2.2`) | Cache-aware context pruning proxy |
-| [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | [`@cmoniq/cmoniq-reqcoon`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqcoon) | Published (`v0.3.0`) | Local-first requirement traceability and drift detection |
-| reqoncile | `@cmoniq/cmoniq-reqoncile` | Cmoniq Pro — coming soon | LLM-assisted requirement-to-implementation audit engine |
-| [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | [`@cmoniq/cmoniq-reqflect`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqflect) | Published (`v0.2.1`) | In-context requirement lookup, human review, and proposal handoff |
-| [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | [`@cmoniq/cmoniq-quotapus`](https://www.npmjs.com/package/@cmoniq/cmoniq-quotapus) | Published (`v0.3.0`) | Use every drop of your AI subscription room |
-| taskybara | `@cmoniq/cmoniq-taskybara` | Cmoniq Pro — coming soon | Unattended overnight batch runner for coding agents |
-| benchhound | `@cmoniq/cmoniq-benchhound` | Coming soon | Offline verification for a word-count coding exercise |
+| <img src="./assets/icons/rizzstructions.svg" width="20" height="20" alt="rizzstructions" /> [rizzstructions](https://github.com/cmoniq/cmoniq-rizzstructions) | [`@cmoniq/cmoniq-rizzstructions`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzstructions) | Published (`v0.6.4`) | Just-in-time agent instructions, playbooks, and craft domains |
+| <img src="./assets/icons/rattorney.svg" width="20" height="20" alt="rattorney" /> [rattorney](https://github.com/cmoniq/cmoniq-rattorney) | [`@cmoniq/cmoniq-rattorney`](https://www.npmjs.com/package/@cmoniq/cmoniq-rattorney) | Published (`v0.4.1`) | Request contracts, tasks, memories, and worktree landing |
+| <img src="./assets/icons/tracehound.svg" width="20" height="20" alt="tracehound" /> [tracehound](https://github.com/cmoniq/cmoniq-tracehound) | [`@cmoniq/cmoniq-tracehound`](https://www.npmjs.com/package/@cmoniq/cmoniq-tracehound) | Published (`v0.3.1`) | Read-only unified session & cross-tool trace inspector |
+| <img src="./assets/icons/squirrelevant.svg" width="20" height="20" alt="squirrelevant" /> [squirrelevant](https://github.com/cmoniq/cmoniq-squirrelevant) | [`@cmoniq/cmoniq-squirrelevant`](https://www.npmjs.com/package/@cmoniq/cmoniq-squirrelevant) | Published (`v0.3.0`) | Cache-aware context pruning proxy |
+| <img src="./assets/icons/reqcoon.svg" width="20" height="20" alt="reqcoon" /> [reqcoon](https://github.com/cmoniq/cmoniq-reqcoon) | [`@cmoniq/cmoniq-reqcoon`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqcoon) | Published (`v0.4.0`) | Local-first requirement traceability and drift detection |
+| <img src="./assets/icons/reqoncile.svg" width="20" height="20" alt="reqoncile" /> reqoncile | `@cmoniq/cmoniq-reqoncile` | Cmoniq Pro — coming soon | LLM-assisted requirement-to-implementation audit engine |
+| <img src="./assets/icons/reqflect.svg" width="20" height="20" alt="reqflect" /> [reqflect](https://github.com/cmoniq/cmoniq-reqflect) | [`@cmoniq/cmoniq-reqflect`](https://www.npmjs.com/package/@cmoniq/cmoniq-reqflect) | Published (`v0.2.2`) | In-context requirement lookup, human review, and proposal handoff |
+| <img src="./assets/icons/quotapus.svg" width="20" height="20" alt="quotapus" /> [quotapus](https://github.com/cmoniq/cmoniq-quotapus) | [`@cmoniq/cmoniq-quotapus`](https://www.npmjs.com/package/@cmoniq/cmoniq-quotapus) | Published (`v0.3.1`) | Use every drop of your AI subscription room |
+| <img src="./assets/icons/taskybara.svg" width="20" height="20" alt="taskybara" /> taskybara | `@cmoniq/cmoniq-taskybara` | Cmoniq Pro — coming soon | Unattended overnight batch runner for coding agents |
+| <img src="./assets/icons/benchhound.svg" width="20" height="20" alt="benchhound" /> benchhound | `@cmoniq/cmoniq-benchhound` | Free — Preview | Deterministic offline fixture verifier and reqcoon benchmark recorder |
 
 ## How They Cooperate (rizzstructions + rattorney + reqcoon + reqflect + squirrelevant + quotapus + tracehound)
 
-- **rizzstructions ↔ rattorney (Config-compiled playbooks & live gating):** rizzstructions compiles rattorney's rizzdeck directly from rattorney's active JSON config toggles, delivering only enabled rules and reminders while removing standalone skill duplication.
-- **reqcoon ↔ rattorney (Requirement-linked contracts & commits):** rattorney records governing reqcoon requirement IDs on request readings and verifies commit-message links against .reqcoon/ and .specify/.
-- **reqflect ↔ reqcoon (In-context requirement review & proposals):** reqflect reads live reqcoon requirement chains and hands human reviews or wording proposals back to reqcoon's records service or local outbox.
-- **rizzstructions → squirrelevant (Superseded context pruning with lossless recall):** rizzstructions and rattorney emit marked context landmarks so squirrelevant prunes older re-injected instructions and re-read task views only when prompt-cache savings pay off, keeping every cut recallable.
-- **rizzstructions → tracehound (Rule & skill injection traces):** Every injected skill, handbook, and reminder logs structured cmon_session and cmon_trace records through cmon-logging.
-- **rattorney → tracehound (Request, task & worktree audit trail):** Request readings, validations, task state transitions, and worktree gates emit correlated cmon_trace and cmon_task archive lines.
-- **quotapus → tracehound (Gateway quota & structured run archives):** quotapus writes correlated cmon-logging archives and serves live GET /limits room reports so tracehound --siblings inspects quota headroom alongside session traces.
-- **tracehound → rizzstructions (Read-only --siblings timeline & rule feedback):** tracehound session <id> --siblings merges every installed sibling's archives read-only into one chronological timeline so you can inspect failures and refine playbooks.
+<!-- diagram-spec: ./assets/ecosystem.json -->
+![Cmoniq tool ecosystem diagram](./assets/ecosystem.svg)
 
-## Shared Foundation Libraries
+<details>
+<summary>Verified cooperation pairs (13)</summary>
+
+- **rizzstructions ↔ rattorney:** Deliver rattorney's config-aware rizzplay and enforce task-focus abilities automatically in your IDE.
+- **rizzstructions ↔ squirrelevant:** Preserves context landmarks and recall pointers across compaction while superseded injections drop out.
+- **rizzstructions ↔ tracehound:** Inspect every rule, handbook, and skill delivery event in one read-only cross-tool session timeline.
+- **rattorney ↔ squirrelevant:** Re-read task snapshots drop out: only the latest view of each task stays in context.
+- **rattorney ↔ reqcoon:** Readings bind to live workspace requirements — stale requirement text or skipped searches are caught before editing begins.
+- **tracehound → rattorney:** Correlate request contracts, readings, and validations alongside log archives in one read-only session query.
+- **tracehound → squirrelevant:** Inspect proxy health, cache hits, and pruning telemetry alongside every agent session.
+- **reqcoon ↔ reqflect:** Surface governing requirements inline inside CLIs, HTTP routes, and web UIs — and route human reviews and wording proposals back to reqcoon.
+- **reqcoon → tracehound:** Inspect reqcoon and reqcoon-records run archives read-only alongside sibling tools in one timeline.
+- **reqflect → rattorney:** Embed the reqflect HTTP handler and web overlay inside rattorney's UI to inspect and review governing requirements in place.
+- **reqflect → tracehound:** Inspect reqflect lookup, records-delivery, and outbox-queue archives read-only.
+- **quotapus → rizzstructions:** Route optional model-assisted target identification through quotapus's local gateway while keeping subscription keys isolated.
+- **quotapus → tracehound:** Inspect every quotapus call outcome, refusal, and config reload archive read-only alongside sibling tools in one timeline.
+
+</details>
+
+<details>
+<summary>Shared Foundation Libraries (6)</summary>
 
 | Library | Package | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.5.0`) | Structured archive logger and parser shared across Cmoniq CLIs |
-| [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | [`@cmoniq/cmoniq-config`](https://www.npmjs.com/package/@cmoniq/cmoniq-config) | Published (`v0.2.1`) | Canonical JSON config and installed-tools manifest helper |
-| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.4.0`) | Unified hook events, actions, and settings adapter for agentic IDEs |
-| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | [`@cmoniq/cmoniq-lockodile`](https://www.npmjs.com/package/@cmoniq/cmoniq-lockodile) | Published (`v0.2.1`) | Zero-dependency secret resolver for op://, sops://, env://, and file:// references |
-| [redactor](https://github.com/cmoniq/cmoniq-redactor) | [`@cmoniq/cmoniq-redactor`](https://www.npmjs.com/package/@cmoniq/cmoniq-redactor) | Published (`v0.2.0`) | Deterministic secret and personal-data redaction engine and rule set |
-| [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | [`@cmoniq/cmoniq-rizzler`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzler) | Published (`v0.2.1`) | Single-source rizzdeck compiler for native IDE skills and rizzplays |
+| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.5.1`) | Structured archive logger and parser shared across Cmoniq CLIs |
+| [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | [`@cmoniq/cmoniq-config`](https://www.npmjs.com/package/@cmoniq/cmoniq-config) | Published (`v0.3.0`) | Canonical JSON config and installed-tools manifest helper |
+| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.6.0`) | Unified hook events, actions, and settings adapter for agentic IDEs |
+| [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | [`@cmoniq/cmoniq-lockodile`](https://www.npmjs.com/package/@cmoniq/cmoniq-lockodile) | Published (`v0.2.2`) | Zero-dependency secret resolver for op://, sops://, env://, and file:// references |
+| [redactor](https://github.com/cmoniq/cmoniq-redactor) | [`@cmoniq/cmoniq-redactor`](https://www.npmjs.com/package/@cmoniq/cmoniq-redactor) | Published (`v0.2.1`) | Deterministic secret and personal-data redaction engine and rule set |
+| [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | [`@cmoniq/cmoniq-rizzler`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzler) | Published (`v0.2.2`) | Single-source rizzdeck compiler for native IDE skills and rizzplays |
+
+</details>
 
 ## Zero-Friction Lifecycle
 
-- **Seamless integration:** Keep using Claude Code, OpenCode, Antigravity, or Codex. Tools wire in additively and back up any routed config before changing it.
-- **Effortless maintenance:** Verify every tool locally with doctor --json or check, and update via npm when you’re ready — zero hand-edited config sprawl.
-- **One-command uninstall:** Run <tool> uninstall to restore editor wiring and hooks, or npm uninstall -g for standalone CLIs. Your local data stays on disk.
+- **Works with the setup you have:** Keep using Claude Code, OpenCode, Antigravity, or Codex. Tools wire in additively and back up any routed config before changing it.
+- **Easy to keep up to date:** Verify every tool locally with doctor --json or check, and update via npm when you’re ready — zero hand-edited config sprawl.
+- **One command removes it:** Run <tool> uninstall to restore editor wiring and hooks, or npm uninstall -g for standalone CLIs. Your local data stays on disk.
 
 <!-- /generated -->

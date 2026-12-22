@@ -1,0 +1,30 @@
+# generated: readmeerkat org-kit
+name: Reusable Node.js CI
+
+on:
+  workflow_call:
+    inputs:
+      node-version:
+        description: "Node.js version to run tests against"
+        required: false
+        type: string
+        default: "22"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version }}
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build if script exists
+        run: npm run build --if-present
+      - name: Run test suite
+        run: npm test

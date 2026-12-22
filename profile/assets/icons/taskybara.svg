@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Taskybara">
+  <!-- Cute small side ears -->
+  <polygon fill="#946840" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="4.4,14.2 4.8,9.0 10.0,9.6 9.6,14.4" />
+  <polygon fill="#946840" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="27.6,14.2 27.2,9.0 22.0,9.6 22.4,14.4" />
+  <!-- Full-frame broad gentle capybara head -->
+  <polygon fill="#C89B68" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="5.0,14.0 9.0,8.8 23.0,8.8 27.0,14.0 26.2,24.0 20.8,28.5 11.2,28.5 5.8,24.0" />
+  <polygon fill="#E2C296" points="7.4,15.2 11.4,15.2 10.6,22.4 7.4,21.0" />
+  <polygon fill="#E2C296" points="24.6,15.2 20.6,15.2 21.4,22.4 24.6,21.0" />
+  <!-- Crisp emerald task-checkmark tile perched on crown -->
+  <rect fill="#58C480" stroke="#12110E" stroke-width="1.8" x="11.6" y="3.4" width="8.8" height="7.6" rx="2.0" />
+  <polyline fill="none" stroke="#FAF5E8" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" points="13.8,7.3 15.4,8.9 18.2,5.6" />
+  <!-- High wide-set serene capybara eyes -->
+  <line x1="8.0" y1="15.6" x2="12.2" y2="15.6" stroke="#12110E" stroke-width="2.0" stroke-linecap="round" />
+  <line x1="19.8" y1="15.6" x2="24.0" y2="15.6" stroke="#12110E" stroke-width="2.0" stroke-linecap="round" />
+  <circle fill="#12110E" cx="10.1" cy="16.5" r="1.15" />
+  <circle fill="#12110E" cx="21.9" cy="16.5" r="1.15" />
+  <!-- Broad warm-umber capybara snout -->
+  <polygon fill="#9A6E44" stroke="#12110E" stroke-width="1.5" stroke-linejoin="round" points="10.8,19.5 21.2,19.5 22.4,25.0 19.4,27.4 12.6,27.4 9.6,25.0" />
+  <circle fill="#12110E" cx="13.4" cy="21.9" r="1.05" />
+  <circle fill="#12110E" cx="18.6" cy="21.9" r="1.05" />
+  <path fill="none" stroke="#12110E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M 16,22.9 L 16,24.8 M 13.8,25.4 L 16,24.8 L 18.2,25.4" />
+</svg>

@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="582" viewBox="0 0 1120 582" role="img" aria-label="Cmoniq tool ecosystem diagram">
+  <defs>
+    <linearGradient id="eco-spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#0EB39C" />
+      <stop offset="100%" stop-color="#22D399" />
+    </linearGradient>
+    <pattern id="eco-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#DDE7F0" stroke-width="1" />
+    </pattern>
+    <marker id="eco-arrow-ocean-end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0D82B8" />
+    </marker>
+    <marker id="eco-arrow-ocean-start" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1 L 1 5 L 9 9 z" fill="#0D82B8" />
+    </marker>
+    <marker id="eco-arrow-agent-end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0A8A72" />
+    </marker>
+  </defs>
+  <rect width="1120" height="582" fill="#FFFFFF" />
+  <rect width="1120" height="582" fill="url(#eco-grid)" opacity="0.55" />
+  <rect x="0" y="0" width="1120" height="6" fill="url(#eco-spectrum)" />
+  <rect x="16" y="16" width="1088" height="550" rx="14" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+  <text x="40" y="52" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1A2B3E">Standalone by default. Sharper together.</text>
+  <text x="40" y="76" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="500" fill="#4B5C6E">Every tool works on its own — pair them for shared rules, contracts, pruning, quota, and unified traces.</text>
+  <path d="M 164 144 Q 296 105 428 144" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 164 266 C 164 302, 296 302, 296 356" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 146 266 C 146 311, 824 311, 824 356" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 428 266 C 428 320, 278 320, 278 356" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 410 144 Q 551 98 692 144" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 806 356 C 806 293, 410 293, 410 266" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 824 478 Q 560 532 296 478" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 674 144 Q 815 98 956 144" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
+  <path d="M 692 266 C 692 320, 842 320, 842 356" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 938 144 Q 692 91 446 144" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 956 266 C 956 293, 788 293, 788 356" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 560 356 C 560 302, 182 302, 182 266" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <path d="M 560 478 Q 683 515 806 478" fill="none" stroke="#0A8A72" stroke-width="1.8" stroke-linecap="round" marker-end="url(#eco-arrow-agent-end)" />
+  <g transform="translate(43 148)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#FFF1C8" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <polygon fill="#C99A2E" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="2.5,21 9,17.5 23,17.5 29.5,21 26,25 16,26.5 6,25" />
+      <polygon fill="#F0C64A" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="8,19.5 10.5,8 16,10.5 21.5,8 24,19.5" />
+      <polygon fill="#D9AB38" stroke="#12110E" stroke-width="1.4" stroke-linejoin="round" points="12.5,9 16,11.2 19.5,9 16,14.5" />
+      <polygon fill="#231F1B" stroke="#12110E" stroke-width="1.6" stroke-linejoin="round" points="8.3,16.2 23.7,16.2 24.2,20 7.8,20" />
+      <polygon fill="#E05252" stroke="#12110E" stroke-width="1.3" stroke-linejoin="round" points="20.5,16 24.5,12.5 23.8,17.5 20.8,18.2" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">rizzstructions</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Rules &amp; Discipline</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Just-in-time agent instructions,</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">playbooks, and craft domains</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-rizzstructions</text>
+  </g>
+  <g transform="translate(307 148)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#FFE4DC" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <polygon fill="#8F887E" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="2.6,11.5 3.0,5.4 7.8,2.6 13.5,3.8 14.5,10 8.5,14" />
+      <polygon fill="#8F887E" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="29.4,11.5 29.0,5.4 24.2,2.6 18.5,3.8 17.5,10 23.5,14" />
+      <polygon fill="#E29B91" points="4.8,10.5 5.2,6.4 8.2,4.6 11.6,5.8 11.6,9.5 8.2,11.6" />
+      <polygon fill="#E29B91" points="27.2,10.5 26.8,6.4 23.8,4.6 20.4,5.8 20.4,9.5 23.8,11.6" />
+      <polygon fill="#262422" stroke="#12110E" stroke-width="1.8" stroke-linejoin="round" points="8.5,23 16,25 23.5,23 22,29.0 16,29.5 10,29.0" />
+      <polygon fill="#6AA9DC" stroke="#12110E" stroke-width="1.3" stroke-linejoin="round" points="14.2,25.2 17.8,25.2 17.2,28.8 16,29.5 14.8,28.8" />
+      <polygon fill="#D8D2C7" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="6.5,12.5 11,9 21,9 25.5,12.5 23.5,20 16,26.5 8.5,20" />
+      <polygon fill="#B8B0A4" stroke="#12110E" stroke-width="1.2" stroke-linejoin="round" points="11.5,9.5 16,12.5 20.5,9.5" />
+      <circle fill="#1F1D1A" cx="11.5" cy="15.5" r="1.8" />
+      <circle fill="#F4F0E8" cx="10.9" cy="14.9" r="0.65" />
+      <circle fill="#BFE4F2" fill-opacity="0.35" stroke="#E6B84C" stroke-width="1.6" cx="20.2" cy="15.5" r="3.2" />
+      <circle fill="#1F1D1A" cx="20.2" cy="15.5" r="1.7" />
+      <circle fill="#F4F0E8" cx="19.6" cy="14.9" r="0.65" />
+      <path fill="none" stroke="#E6B84C" stroke-width="1.2" stroke-linecap="round" d="M 23.1 17.2 Q 24.5 21 21.8 25.2" />
+      <line stroke="#12110E" stroke-width="1.3" stroke-linecap="round" x1="5" y1="19.2" x2="9.2" y2="19.8" />
+      <line stroke="#12110E" stroke-width="1.3" stroke-linecap="round" x1="6" y1="22" x2="9.8" y2="21.6" />
+      <line stroke="#12110E" stroke-width="1.3" stroke-linecap="round" x1="27" y1="19.2" x2="22.8" y2="19.8" />
+      <line stroke="#12110E" stroke-width="1.3" stroke-linecap="round" x1="26" y1="22" x2="22.2" y2="21.6" />
+      <polygon fill="#E29B91" stroke="#12110E" stroke-width="1.4" stroke-linejoin="round" points="13.8,22.2 18.2,22.2 16,25.6" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">rattorney</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Rules &amp; Discipline</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Request contracts, tasks, memories,</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">and worktree landing</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-rattorney</text>
+  </g>
+  <g transform="translate(571 148)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#EBE6FF" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <polygon fill="#7C7469" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="5,13 8,4 14,9" />
+      <polygon fill="#7C7469" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="27,13 24,4 18,9" />
+      <polygon fill="#E2DCCF" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="5,14 9,9 23,9 27,14 25,23 16,28 7,23" />
+      <polygon fill="#1F1D1A" stroke="#12110E" stroke-width="1.5" stroke-linejoin="round" points="6,15 14,14 14,20 8,20" />
+      <polygon fill="#1F1D1A" stroke="#12110E" stroke-width="1.5" stroke-linejoin="round" points="26,15 18,14 18,20 24,20" />
+      <circle fill="#F4F0E8" cx="11" cy="17" r="1.5" />
+      <circle fill="#F4F0E8" cx="21" cy="17" r="1.5" />
+      <polygon fill="#12110E" points="14,22 18,22 16,25" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">reqcoon</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Requirements &amp; Alignment</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Local-first requirement</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">traceability and drift detection</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-reqcoon</text>
+  </g>
+  <g transform="translate(835 148)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#DFF1FF" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <polygon fill="#7D654B" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="11.5,25 20.5,25 22.5,29 9.5,29" />
+      <polygon fill="#E0B24C" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="9.5,2.5 22.5,2.5 27.5,7.5 27.5,20 22.5,25 9.5,25 4.5,20 4.5,7.5" />
+      <polygon fill="#A8E1F2" points="11.5,6 20.5,6 23.8,9.3 23.8,18.2 20.5,21.5 11.5,21.5 8.2,18.2 8.2,9.3" />
+      <polygon fill="#689DC2" points="11.4,21.5 13,17.2 19,17.2 20.6,21.5" />
+      <g transform="translate(10.3, 8.2) scale(0.355)">
+      <polygon fill="#689DC2" points="5,13 8,4 14,9" />
+      <polygon fill="#689DC2" points="27,13 24,4 18,9" />
+      <polygon fill="#689DC2" points="5,14 9,9 23,9 27,14 25,23 16,28 7,23" />
+      </g>
+      <polygon fill="#F4FAFC" points="9.2,11.8 14.8,6.2 17,6.2 9.2,14" />
+      <polygon fill="#F4FAFC" points="9.2,15.6 18.5,6.3 19.7,7.3 9.2,17.4" />
+      <polygon fill="none" stroke="#12110E" stroke-width="1.8" stroke-linejoin="round" points="11.5,6 20.5,6 23.8,9.3 23.8,18.2 20.5,21.5 11.5,21.5 8.2,18.2 8.2,9.3" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">reqflect</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Requirements &amp; Alignment</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">In-context requirement lookup,</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">human review, and proposal handoff</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-reqflect</text>
+  </g>
+  <g transform="translate(175 360)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#FDE8D8" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <polygon fill="#C86832" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="14,27 5,25 2.5,17 4.5,8 10.5,4.5 14.5,7.5 11.5,12.5 10.5,19 14.5,22" />
+      <polygon fill="#E69862" stroke="#12110E" stroke-width="1.3" stroke-linejoin="round" points="6.2,11 9.8,7.5 11.5,9.5 8.5,15.5 5.8,15.5" />
+      <polygon fill="#D17440" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="12.5,16 18.5,15 22,20 21,28 12.5,28 11,22" />
+      <polygon fill="#F0E6D4" stroke="#12110E" stroke-width="1.4" stroke-linejoin="round" points="17.5,17.5 21.8,20.5 21,27.2 16.8,27.2" />
+      <polygon fill="#A95026" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="14.5,10 15,3.5 20.5,7.5" />
+      <polygon fill="#D17440" stroke="#12110E" stroke-width="2" stroke-linejoin="round" points="13,11.5 17.5,7.5 23.5,8.5 26.5,12.5 24,16.5 15.5,17" />
+      <circle fill="#1F1D1A" cx="21" cy="11.5" r="1.8" />
+      <circle fill="#F4F0E8" cx="21.5" cy="10.9" r="0.7" />
+      <circle fill="#12110E" cx="26" cy="12.6" r="1.2" />
+      <polygon fill="#2563EB" stroke="#12110E" stroke-width="1.6" stroke-linejoin="round" points="22.5,18.5 28.5,18.5 29.2,21.5 21.8,21.5" />
+      <polygon fill="#E8BE4A" stroke="#12110E" stroke-width="1.7" stroke-linejoin="round" points="22.4,21.5 28.6,21.5 27.6,26 25.5,28 23.4,26" />
+      <polygon fill="#D17440" stroke="#12110E" stroke-width="1.5" stroke-linejoin="round" points="19,20 23.5,20.5 23,23.5 19,23" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">squirrelevant</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Context &amp; Quota</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Cache-aware context pruning proxy</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-squirrelevant</text>
+  </g>
+  <g transform="translate(439 360)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#DFF3F8" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <defs>
+      <path id="q-arm" stroke="#12110E" stroke-width="1.8" stroke-linejoin="round" d="M -2.1,0 L -2.3,7.8 C -2.4,10.2 -0.8,11.6 1.0,11.4 C 2.5,11.2 2.8,9.4 1.8,8.0 L 1.7,0 Z" />
+      </defs>
+      <g transform="translate(16,17.2) rotate(77)"><use href="#q-arm" fill="#E07596" /></g>
+      <g transform="translate(16,17.2) rotate(-77) scale(-1,1)"><use href="#q-arm" fill="#E07596" /></g>
+      <g transform="translate(16,17.2) rotate(33)"><use href="#q-arm" fill="#E07596" /></g>
+      <g transform="translate(16,17.2) rotate(-33) scale(-1,1)"><use href="#q-arm" fill="#E07596" /></g>
+      <g transform="translate(16,17.2) rotate(55)"><use href="#q-arm" fill="#F49CB6" /></g>
+      <g transform="translate(16,17.2) rotate(-55) scale(-1,1)"><use href="#q-arm" fill="#F49CB6" /></g>
+      <g transform="translate(16,17.2) rotate(11)"><use href="#q-arm" fill="#F49CB6" /></g>
+      <g transform="translate(16,17.2) rotate(-11) scale(-1,1)"><use href="#q-arm" fill="#F49CB6" /></g>
+      <path fill="#F49CB6" stroke="#12110E" stroke-width="2" stroke-linejoin="round" d="M 16,2.5 C 22,2.5 25.2,6.2 24.8,11.2 C 24.5,14.2 22.5,16 22.5,18.2 C 22.5,19.8 19.5,20.5 16,20.5 C 12.5,20.5 9.5,19.8 9.5,18.2 C 9.5,16 7.5,14.2 7.2,11.2 C 6.8,6.2 10,2.5 16,2.5 Z" />
+      <circle fill="#FBC4D5" cx="12.5" cy="7.5" r="2.1" />
+      <circle fill="#FBC4D5" cx="19.8" cy="8.5" r="1.4" />
+      <circle fill="#1F1D1A" cx="12.5" cy="14.8" r="2" />
+      <circle fill="#1F1D1A" cx="19.5" cy="14.8" r="2" />
+      <circle fill="#F4F0E8" cx="11.9" cy="14.1" r="0.75" />
+      <circle fill="#F4F0E8" cx="18.9" cy="14.1" r="0.75" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">quotapus</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Context &amp; Quota</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Use every drop of your AI</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">subscription room</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-quotapus</text>
+  </g>
+  <g transform="translate(703 360)">
+    <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#DCF7EE" stroke="#DDE7F0" stroke-width="1" />
+    <g transform="translate(15 15) scale(1)">
+      <path fill="#944C28" stroke="#12110E" stroke-width="1.9" stroke-linejoin="round"
+      d="M 8.6,26.4 C 5.0,26.2 3.0,23.8 3.2,20.2 C 4.8,19.8 6.4,21.0 7.4,23.2 L 10.2,24.4 Z" />
+      <path fill="#C46F3F" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+      d="M 8.2,16.4 C 10.6,14.8 15.2,14.8 17.6,17.0 C 20.0,19.4 20.6,24.2 19.6,28.4 L 7.8,28.4 C 6.8,24.4 6.8,19.2 8.2,16.4 Z" />
+      <path fill="#F0DBBD" stroke="#12110E" stroke-width="1.35" stroke-linejoin="round"
+      d="M 14.6,17.4 C 17.6,18.8 19.2,22.6 18.6,27.6 L 13.8,27.6 C 14.0,23.2 13.8,19.8 14.6,17.4 Z" />
+      <path fill="#4AC7BC" stroke="#12110E" stroke-width="1.6" stroke-linejoin="round"
+      d="M 9.4,14.4 L 16.6,15.0 L 16.2,17.8 L 9.0,17.0 Z" />
+      <path fill="#C46F3F" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+      d="M 9.4,14.0 C 9.2,10.2 11.4,7.6 14.4,6.4 L 19.4,4.2 C 21.2,4.4 22.2,6.8 21.0,8.6 L 17.2,13.6 C 15.2,15.4 11.4,15.8 9.4,14.0 Z" />
+      <path fill="#F0DBBD"
+      d="M 15.2,8.4 L 19.6,5.8 C 20.8,6.2 21.0,7.8 20.0,9.0 L 16.4,12.2 Z" />
+      <path fill="#6B361D" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
+      d="M 8.8,11.6 C 10.6,11.2 12.6,12.4 12.4,14.8 L 11.6,22.2 C 10.4,23.0 8.4,22.2 8.2,20.2 Z" />
+      <circle fill="#1F1D1A" cx="14.6" cy="9.4" r="1.45" />
+      <circle fill="#F4F0E8" cx="15.0" cy="8.9" r="0.55" />
+      <circle fill="#12110E" cx="20.4" cy="5.4" r="1.35" />
+      <path fill="none" stroke="#4AC7BC" stroke-width="2.0" stroke-linecap="round"
+      d="M 23.2,5.0 C 25.0,6.6 25.6,9.0 24.8,11.4" />
+      <path fill="none" stroke="#E8BE4A" stroke-width="2.0" stroke-linecap="round"
+      d="M 26.2,3.4 C 28.8,5.8 29.4,9.6 28.2,13.0" />
+    </g>
+    <text x="62" y="28" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1A2B3E">tracehound</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#096894">Traces &amp; Benchmarks</text>
+    <text x="12" y="70" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">Read-only unified session &amp;</text>
+    <text x="12" y="85" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="500" fill="#4B5C6E">cross-tool trace inspector</text>
+    <text x="12" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#0A8A72">@cmoniq/cmoniq-tracehound</text>
+  </g>
+  <line x1="40" y1="522" x2="1080" y2="522" stroke="#DDE7F0" stroke-width="1.2" />
+  <circle cx="48" cy="544" r="4.5" fill="#0D82B8" />
+  <text x="60" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#4B5C6E">Bidirectional cooperation</text>
+  <circle cx="268" cy="544" r="4.5" fill="#0A8A72" />
+  <text x="280" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#4B5C6E">Directed integration (13 verified pairs)</text>
+  <text x="1080" y="548" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#64748B">Machine-readable spec: ./assets/ecosystem.json</text>
+</svg>

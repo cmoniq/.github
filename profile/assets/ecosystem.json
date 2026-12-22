@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "archetype": "ecosystem",
+  "theme": "umbrella",
+  "title": "Standalone by default. Sharper together.",
+  "subtitle": "Every tool works on its own — pair them for config-compiled playbooks, requirement-linked contracts, cache-aware pruning, quota visibility, and unified read-only cross-tool traces without writing glue.",
+  "nodes": [
+    {
+      "id": "rizzstructions",
+      "label": "rizzstructions",
+      "layer": "governance",
+      "layerLabel": "Rules & Discipline",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-rizzstructions",
+      "tagline": "Just-in-time agent instructions, playbooks, and craft domains",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-rizzstructions"
+    },
+    {
+      "id": "rattorney",
+      "label": "rattorney",
+      "layer": "governance",
+      "layerLabel": "Rules & Discipline",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-rattorney",
+      "tagline": "Request contracts, tasks, memories, and worktree landing",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-rattorney"
+    },
+    {
+      "id": "reqcoon",
+      "label": "reqcoon",
+      "layer": "requirements",
+      "layerLabel": "Requirements & Alignment",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-reqcoon",
+      "tagline": "Local-first requirement traceability and drift detection",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-reqcoon"
+    },
+    {
+      "id": "reqflect",
+      "label": "reqflect",
+      "layer": "requirements",
+      "layerLabel": "Requirements & Alignment",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-reqflect",
+      "tagline": "In-context requirement lookup, human review, and proposal handoff",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-reqflect"
+    },
+    {
+      "id": "squirrelevant",
+      "label": "squirrelevant",
+      "layer": "context",
+      "layerLabel": "Context & Quota",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-squirrelevant",
+      "tagline": "Cache-aware context pruning proxy",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-squirrelevant"
+    },
+    {
+      "id": "quotapus",
+      "label": "quotapus",
+      "layer": "context",
+      "layerLabel": "Context & Quota",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-quotapus",
+      "tagline": "Use every drop of your AI subscription room",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-quotapus"
+    },
+    {
+      "id": "tracehound",
+      "label": "tracehound",
+      "layer": "observability",
+      "layerLabel": "Traces & Benchmarks",
+      "tier": "free",
+      "status": "published",
+      "packageName": "@cmoniq/cmoniq-tracehound",
+      "tagline": "Read-only unified session & cross-tool trace inspector",
+      "repoUrl": "https://github.com/cmoniq/cmoniq-tracehound"
+    }
+  ],
+  "edges": [
+    {
+      "id": "rizzstructions-rattorney",
+      "from": "rizzstructions",
+      "to": "rattorney",
+      "bidirectional": true,
+      "label": "Deliver rattorney's config-aware rizzplay and enforce task-focus abilities automatically in your IDE.",
+      "detail": "rizzstructions refreshes rattorney's compiled rizzplay through rattorney's push hook whenever rattorney's config changes, serves request-contract instructions by phase, and binds active task focus profiles without standalone skill duplication.",
+      "traces": [
+        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-072, SRQ-RIZ-074, SRQ-RIZ-076 (implemented)",
+        "rattorney .specify/system-requirements/rattorney.md SRQ-RAT-182 (implemented)"
+      ]
+    },
+    {
+      "id": "rizzstructions-squirrelevant",
+      "from": "rizzstructions",
+      "to": "squirrelevant",
+      "bidirectional": true,
+      "label": "Preserves context landmarks and recall pointers across compaction while superseded injections drop out.",
+      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes, open anchors, and squirrelevant recall pointers, while every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
+      "traces": [
+        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-066 (implemented)",
+        "squirrelevant .specify/context.md section rules rizzstructions.skill, .reminder, .handbook, .manual, .domain, .instruction (implemented)"
+      ]
+    },
+    {
+      "id": "rizzstructions-tracehound",
+      "from": "rizzstructions",
+      "to": "tracehound",
+      "bidirectional": true,
+      "label": "Inspect every rule, handbook, and skill delivery event in one read-only cross-tool session timeline.",
+      "detail": "rizzstructions logs structured cmon_session and cmon_trace records via cmon-logging so tracehound can trace why each prompt fired alongside sibling tool events.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-006 (implemented)",
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-006 (implemented)"
+      ]
+    },
+    {
+      "id": "rattorney-squirrelevant",
+      "from": "rattorney",
+      "to": "squirrelevant",
+      "bidirectional": true,
+      "label": "Re-read task snapshots drop out: only the latest view of each task stays in context.",
+      "detail": "Every rattorney task command (create, show, edit, update) prints the task as a marked section. When squirrelevant runs alongside rattorney, superseded reads of the same task are cut from long sessions while staying recallable by ID.",
+      "traces": [
+        "rattorney .specify/context.md rattorney.task (implemented)",
+        "squirrelevant .specify/context.md section rule rattorney.task (implemented)"
+      ]
+    },
+    {
+      "id": "rattorney-reqcoon",
+      "from": "rattorney",
+      "to": "reqcoon",
+      "bidirectional": true,
+      "label": "Readings bind to live workspace requirements — stale requirement text or skipped searches are caught before editing begins.",
+      "detail": "In workspaces with reqcoon projects, rattorney requires a requirement search (or a fresh inherited requirement context from a task or continued request) before accepting a reading, and refuses stale contexts when requirement wording changed.",
+      "traces": [
+        "rattorney .specify/system-requirements/rattorney.md SRQ-RAT-187, SRQ-RAT-188 (verified)",
+        "reqcoon .specify/system-requirements/reqcoon.md SRQ-REQ-024 (implemented)"
+      ]
+    },
+    {
+      "id": "tracehound-rattorney",
+      "from": "tracehound",
+      "to": "rattorney",
+      "bidirectional": false,
+      "label": "Correlate request contracts, readings, and validations alongside log archives in one read-only session query.",
+      "detail": "When you pass --siblings to tracehound session, tracehound invokes rattorney request status read-only under a 5-second timeout and attaches its JSON lane without opening rattorney's database.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-004 (implemented)"
+      ]
+    },
+    {
+      "id": "tracehound-squirrelevant",
+      "from": "tracehound",
+      "to": "squirrelevant",
+      "bidirectional": false,
+      "label": "Inspect proxy health, cache hits, and pruning telemetry alongside every agent session.",
+      "detail": "tracehound reads squirrelevant's cmon-logging archives, aggregates cache and cut metrics in export-diagnostics --anonymized, and queries squirrelevant doctor --json as a read-only sibling lane.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-004, SRQ-TRH-005 (implemented)"
+      ]
+    },
+    {
+      "id": "reqcoon-reqflect",
+      "from": "reqcoon",
+      "to": "reqflect",
+      "bidirectional": true,
+      "label": "Surface governing requirements inline inside CLIs, HTTP routes, and web UIs — and route human reviews and wording proposals back to reqcoon.",
+      "detail": "reqflect fetches requirement chains from reqcoon and hands human requirement reviews, alignment reviews, and change proposals back to reqcoon's records service or durable local outbox.",
+      "traces": [
+        "reqflect .specify/system-requirements/reqflect.md SRQ-RFL-005, SRQ-RFL-008, SRQ-RFL-012 (implemented)"
+      ]
+    },
+    {
+      "id": "reqcoon-tracehound",
+      "from": "reqcoon",
+      "to": "tracehound",
+      "bidirectional": false,
+      "label": "Inspect reqcoon and reqcoon-records run archives read-only alongside sibling tools in one timeline.",
+      "detail": "reqcoon logs every command, Cockpit request, bridge call, and records boundary through cmon-logging so tracehound can inspect warnings, refusals, and session timelines without touching reqcoon's SQLite store.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-004 (implemented)"
+      ]
+    },
+    {
+      "id": "reqflect-rattorney",
+      "from": "reqflect",
+      "to": "rattorney",
+      "bidirectional": false,
+      "label": "Embed the reqflect HTTP handler and web overlay inside rattorney's UI to inspect and review governing requirements in place.",
+      "detail": "reqflect's transport-agnostic HTTP handler mounts cleanly under any host prefix without disturbing non-reqflect routes, exposing X-Reqflect-Srqs headers and the reqflect-srq overlay chip.",
+      "traces": [
+        "reqflect .specify/system-requirements/reqflect.md SRQ-RFL-003 (implemented)"
+      ]
+    },
+    {
+      "id": "reqflect-tracehound",
+      "from": "reqflect",
+      "to": "tracehound",
+      "bidirectional": false,
+      "label": "Inspect reqflect lookup, records-delivery, and outbox-queue archives read-only.",
+      "detail": "reqflect logs every boundary event (reqcoon_show, reqcoon_report, records_put, outbox_queue) and refusal through cmon-logging for read-only cross-tool inspection in tracehound.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001 (implemented)"
+      ]
+    },
+    {
+      "id": "quotapus-rizzstructions",
+      "from": "quotapus",
+      "to": "rizzstructions",
+      "bidirectional": false,
+      "label": "Route optional model-assisted target identification through quotapus's local gateway while keeping subscription keys isolated.",
+      "detail": "When deterministic path signals are ambiguous, rizzstructions sends target identification requests to quotapus over loopback HTTP using only allowed models from quotapus's config, and falls back to deterministic matching whenever quotapus is stopped.",
+      "traces": [
+        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-003 (implemented)",
+        "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-001 (verified)"
+      ]
+    },
+    {
+      "id": "quotapus-tracehound",
+      "from": "quotapus",
+      "to": "tracehound",
+      "bidirectional": false,
+      "label": "Inspect every quotapus call outcome, refusal, and config reload archive read-only alongside sibling tools in one timeline.",
+      "detail": "quotapus writes structured cmon-logging archives (quotapus.call.answered, quotapus.call.refused, quotapus.call.failed) with caller, model, tokens, status, reason, and duration so tracehound can inspect usage and failures without reading keys.",
+      "traces": [
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001 (implemented)",
+        "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-006 (verified)"
+      ]
+    }
+  ]
+}
