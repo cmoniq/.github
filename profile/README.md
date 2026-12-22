@@ -67,9 +67,9 @@ Cmoniq’s core CLIs are free, local, open source tools. They keep your coding a
 
 | Library | Package | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.5.2`) | Structured archive logger and parser shared across Cmoniq CLIs |
+| [cmon-logging](https://github.com/cmoniq/cmoniq-logging) | [`@cmoniq/cmoniq-logging`](https://www.npmjs.com/package/@cmoniq/cmoniq-logging) | Published (`v0.5.3`) | Structured archive logger and parser shared across Cmoniq CLIs |
 | [cmoniq-config](https://github.com/cmoniq/cmoniq-config) | [`@cmoniq/cmoniq-config`](https://www.npmjs.com/package/@cmoniq/cmoniq-config) | Published (`v0.4.0`) | Canonical JSON config and installed-tools manifest helper |
-| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.7.0`) | Unified hook events, actions, and settings adapter for agentic IDEs |
+| [ide-adapter](https://github.com/cmoniq/cmoniq-ide-adapter) | [`@cmoniq/cmoniq-ide-adapter`](https://www.npmjs.com/package/@cmoniq/cmoniq-ide-adapter) | Published (`v0.7.1`) | Unified hook events, actions, and settings adapter for agentic IDEs |
 | [lockodile](https://github.com/cmoniq/cmoniq-lockodile) | [`@cmoniq/cmoniq-lockodile`](https://www.npmjs.com/package/@cmoniq/cmoniq-lockodile) | Published (`v0.2.3`) | Zero-dependency secret resolver for op://, sops://, env://, and file:// references |
 | [redactor](https://github.com/cmoniq/cmoniq-redactor) | [`@cmoniq/cmoniq-redactor`](https://www.npmjs.com/package/@cmoniq/cmoniq-redactor) | Published (`v0.2.2`) | Deterministic secret and personal-data redaction engine and rule set |
 | [rizzler](https://github.com/cmoniq/cmoniq-rizzler) | [`@cmoniq/cmoniq-rizzler`](https://www.npmjs.com/package/@cmoniq/cmoniq-rizzler) | Published (`v0.2.3`) | Single-source rizzdeck compiler for native IDE skills and rizzplays |
