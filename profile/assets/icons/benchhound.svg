@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Benchhound">
-  <!-- Classic bird-dog pointing stance: lifted pointing foreleg in background, strong standing front leg in foreground, sturdier legs & determined gaze -->
-  <!-- Straight horizontal pointing tail on left -->
-  <path fill="#9E6A3A" stroke="#12110E" stroke-width="1.9" stroke-linejoin="round"
-    d="M 7.8,17.2 L 2.8,15.6 C 2.5,16.4 2.8,17.8 3.7,18.4 L 8.0,19.8 Z" />
-  <!-- Background lifted pointing foreleg (drawn BEHIND torso & standing leg for clean depth!) -->
-  <path fill="#A6703D" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
-    d="M 19.6,19.4 L 24.4,21.0 L 22.6,25.8 L 20.0,24.8 L 21.2,22.2 L 18.6,21.4 Z" />
-  <!-- Sleek pointer torso -->
-  <path fill="#D89D5E" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
-    d="M 7.0,17.0 C 9.6,15.4 15.6,15.2 20.0,16.2 C 21.8,16.8 22.0,20.6 19.8,22.0 C 17.2,23.0 13.6,22.0 10.6,21.4 C 8.0,21.0 6.4,19.2 7.0,17.0 Z" />
-  <path fill="#F4E8D2"
-    d="M 17.2,17.2 C 19.6,17.6 20.4,19.8 19.0,21.4 C 17.6,22.0 16.2,21.6 15.4,20.8 Z" />
-  <!-- Sturdy near hind leg (slightly wider/stronger thigh, angled hock & grounded paw) -->
-  <path fill="#D89D5E" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
-    d="M 6.8,18.6 C 9.4,18.4 11.0,20.0 10.2,22.6 L 8.6,25.0 L 9.2,28.8 L 5.6,28.8 C 5.4,27.2 6.2,26.6 6.6,26.4 L 5.8,24.4 L 6.6,21.2 Z" />
-  <!-- Strong foreground standing front leg (drawn IN FRONT of torso, slightly wider/sturdier!) -->
-  <path fill="#D89D5E" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
-    d="M 15.6,20.4 L 19.0,20.6 L 18.8,28.8 L 15.2,28.8 C 15.2,27.2 16.0,26.8 16.4,26.6 Z" />
-  <!-- Cobalt collar -->
-  <path fill="#3468B5" stroke="#12110E" stroke-width="1.6" stroke-linejoin="round"
-    d="M 15.0,13.8 L 20.4,15.4 L 19.6,18.0 L 14.4,16.4 Z" />
-  <!-- Level forward-extended pointer head -->
-  <path fill="#D89D5E" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
-    d="M 13.6,11.6 C 14.2,7.2 18.0,6.4 21.2,8.0 L 27.2,9.8 C 28.2,10.6 27.8,13.8 25.8,14.8 L 20.4,16.0 C 17.0,16.4 13.4,14.6 13.6,11.6 Z" />
-  <path fill="#F4E8D2"
-    d="M 21.4,11.0 L 26.6,11.2 L 25.8,14.0 L 20.8,14.8 Z" />
-  <!-- Velvety floppy chestnut ear -->
-  <path fill="#6E3D20" stroke="#12110E" stroke-width="1.8" stroke-linejoin="round"
-    d="M 13.8,9.2 C 15.4,8.8 17.2,10.0 17.0,12.2 L 15.6,18.0 C 14.4,18.8 12.6,18.0 12.4,16.2 Z" />
-  <!-- Determined focused eye (level heroic brow + bright glint) -->
-  <circle fill="#1F1D1A" cx="20.6" cy="10.8" r="1.55" />
-  <circle fill="#F4F0E8" cx="21.1" cy="10.3" r="0.55" />
-  <line x1="18.6" y1="8.8" x2="22.4" y2="9.3" stroke="#12110E" stroke-width="1.5" stroke-linecap="round" />
-  <polygon fill="#12110E" points="26.0,9.8 28.2,10.4 27.0,12.2" />
+  <!-- Centered, sturdier full pointing hound in cool silver-slate & cream coat with clear lifted pointing foreleg & crimson Bench collar -->
+  <!-- Straight horizontal pointing tail -->
+  <path fill="#6D7E91" stroke="#12110E" stroke-width="1.9" stroke-linejoin="round"
+    d="M 7.6,14.8 L 2.8,12.6 C 2.5,13.8 2.8,15.4 3.8,16.2 L 8.0,17.8 Z" />
+  <!-- Lifted pointing foreleg extending cleanly forward with clear daylight gap from standing leg -->
+  <path fill="#95A4B4" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
+    d="M 20.2,17.2 L 26.8,18.4 L 25.4,24.0 L 22.4,23.2 L 23.2,20.4 L 19.6,19.8 Z" />
+  <!-- Sturdier sleek pointer torso -->
+  <path fill="#E6ECF1" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+    d="M 6.6,14.6 C 9.6,12.6 15.8,12.4 20.4,13.8 C 22.4,14.8 22.6,19.2 20.0,20.6 C 17.0,21.8 13.2,20.8 10.0,20.2 C 7.4,19.6 5.8,17.2 6.6,14.6 Z" />
+  <path fill="#95A4B4"
+    d="M 7.8,14.8 C 10.6,13.4 14.6,13.4 17.4,14.4 L 16.0,17.2 C 13.0,17.2 9.8,17.0 7.8,16.2 Z" />
+  <!-- Sturdy near hind leg -->
+  <path fill="#E6ECF1" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
+    d="M 6.6,16.8 C 9.4,16.6 11.2,18.4 10.4,21.4 L 8.8,24.2 L 9.4,28.2 L 5.2,28.2 C 5.0,26.4 5.8,25.8 6.2,25.6 L 5.4,23.2 L 6.2,19.6 Z" />
+  <!-- Strong foreground standing front leg tucked slightly back for clean silhouette daylight -->
+  <path fill="#E6ECF1" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
+    d="M 15.0,18.8 L 18.8,19.0 L 18.6,28.2 L 14.6,28.2 C 14.6,26.4 15.4,26.0 15.8,25.8 Z" />
+  <!-- Bold crimson Bench collar -->
+  <path fill="#E05252" stroke="#12110E" stroke-width="1.7" stroke-linejoin="round"
+    d="M 14.6,11.0 L 20.8,12.8 L 20.0,15.8 L 13.8,14.0 Z" />
+  <!-- Forward-extended pointer head -->
+  <path fill="#ECE8E0" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+    d="M 13.4,9.0 C 14.0,4.2 18.2,3.4 21.8,5.2 L 28.2,7.2 C 29.2,8.2 28.8,11.8 26.6,12.8 L 20.8,14.0 C 17.0,14.4 13.2,12.4 13.4,9.0 Z" />
+  <path fill="#F7F4EE"
+    d="M 21.6,8.4 L 27.4,8.6 L 26.4,11.8 L 21.0,12.6 Z" />
+  <!-- Deep slate floppy ear -->
+  <path fill="#45586C" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
+    d="M 13.4,6.4 C 15.2,6.0 17.2,7.4 17.0,9.8 L 15.4,16.4 C 14.0,17.2 12.0,16.4 11.8,14.2 Z" />
+  <!-- Focused eye + brow + nose -->
+  <circle fill="#1F1D1A" cx="21.0" cy="8.2" r="1.65" />
+  <circle fill="#F4F0E8" cx="21.5" cy="7.6" r="0.6" />
+  <line x1="18.8" y1="6.0" x2="23.0" y2="6.6" stroke="#12110E" stroke-width="1.55" stroke-linecap="round" />
+  <polygon fill="#12110E" points="26.6,7.2 29.0,7.8 27.8,10.0" />
 </svg>

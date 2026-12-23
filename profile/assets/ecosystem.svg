@@ -178,7 +178,7 @@
   </g>
   <g transform="translate(703 360)">
     <rect width="242" height="114" rx="12" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
-    <rect x="10" y="10" width="42" height="42" rx="9" fill="#DCF7EE" stroke="#DDE7F0" stroke-width="1" />
+    <rect x="10" y="10" width="42" height="42" rx="9" fill="#DCF6EE" stroke="#DDE7F0" stroke-width="1" />
     <g transform="translate(15 15) scale(1)">
       <path fill="#944C28" stroke="#12110E" stroke-width="1.9" stroke-linejoin="round"
       d="M 8.6,26.4 C 5.0,26.2 3.0,23.8 3.2,20.2 C 4.8,19.8 6.4,21.0 7.4,23.2 L 10.2,24.4 Z" />
