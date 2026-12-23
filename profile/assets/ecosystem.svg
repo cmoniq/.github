@@ -22,7 +22,7 @@
   <rect width="1120" height="582" fill="url(#eco-grid)" opacity="0.55" />
   <rect x="0" y="0" width="1120" height="6" fill="url(#eco-spectrum)" />
   <rect x="16" y="16" width="1088" height="550" rx="14" fill="#FFFFFF" stroke="#C5D6E6" stroke-width="1.5" />
-  <text x="40" y="52" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1A2B3E">Standalone by default. Sharper together.</text>
+  <text x="40" y="52" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1A2B3E">Better together. Standalone on demand.</text>
   <text x="40" y="76" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="500" fill="#4B5C6E">Every tool works on its own — pair them for shared rules, contracts, pruning, quota, and unified traces.</text>
   <path d="M 164 144 Q 296 105 428 144" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />
   <path d="M 164 266 C 164 302, 296 302, 296 356" fill="none" stroke="#0D82B8" stroke-width="1.8" stroke-linecap="round" marker-start="url(#eco-arrow-ocean-start)" marker-end="url(#eco-arrow-ocean-end)" />

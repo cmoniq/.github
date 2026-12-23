@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "archetype": "ecosystem",
   "theme": "umbrella",
-  "title": "Standalone by default. Sharper together.",
+  "title": "Better together. Standalone on demand.",
   "subtitle": "Every tool works on its own — pair them for config-compiled playbooks, requirement-linked contracts, cache-aware pruning, quota visibility, and unified read-only cross-tool traces without writing glue.",
   "nodes": [
     {
