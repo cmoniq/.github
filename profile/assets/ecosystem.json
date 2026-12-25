@@ -101,10 +101,11 @@
       "from": "rizzstructions",
       "to": "squirrelevant",
       "bidirectional": true,
-      "label": "Preserves context landmarks and recall pointers across compaction while superseded injections drop out.",
-      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes, open anchors, and squirrelevant recall pointers, while every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
+      "label": "Preserves context landmarks across compaction while squirrelevant's own hook preserves recall pointers and drops superseded injections.",
+      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes, active requests, landmarks, and open anchors, while squirrelevant's parallel ide-adapter hook preserves bounded active recall pointers and every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
       "traces": [
         "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-066 (implemented)",
+        "squirrelevant .specify/system-requirements/squirrelevant.md SRQ-SRT-020 (implemented)",
         "squirrelevant .specify/context.md section rules rizzstructions.skill, .reminder, .handbook, .manual, .domain, .instruction (implemented)"
       ]
     },
@@ -118,6 +119,18 @@
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-006 (implemented)",
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-006 (implemented)"
+      ]
+    },
+    {
+      "id": "rizzstructions-quotapus",
+      "from": "rizzstructions",
+      "to": "quotapus",
+      "bidirectional": true,
+      "label": "Deliver dismissible in-chat subscription-switch nudges from quotapus's live quota advice and route optional target identification through quotapus's local gateway.",
+      "detail": "quotapus pushes ranked subscription pools and active dismissals to rizzstructions' machine-wide state (POST /state, namespace: quota-advice) so rizzstructions emits low-noise switch nudges across OpenCode, Claude Code, Codex, and Antigravity, while rizzstructions optionally routes ambiguous target identification through quotapus's loopback gateway.",
+      "traces": [
+        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-042, SRQ-RIZ-079 (verified)",
+        "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-001, SRQ-QTP-025 (verified)"
       ]
     },
     {
@@ -137,8 +150,8 @@
       "from": "rattorney",
       "to": "reqcoon",
       "bidirectional": true,
-      "label": "Readings bind to live workspace requirements — stale requirement text or skipped searches are caught before editing begins.",
-      "detail": "In workspaces with reqcoon projects, rattorney requires a requirement search (or a fresh inherited requirement context from a task or continued request) before accepting a reading, and refuses stale contexts when requirement wording changed.",
+      "label": "Tracked writes bind to live workspace requirements — missing project lookups or stale requirement text are caught before code changes land.",
+      "detail": "In workspaces with reqcoon projects, rattorney accepts readings freely (refusing only stale inherited contexts) and enforces requirement coverage at detected write time on tracked implementation and specification paths per project, naming manifest-linked SRQ ids and exact reqcoon commands on refusal.",
       "traces": [
         "rattorney .specify/system-requirements/rattorney.md SRQ-RAT-187, SRQ-RAT-188 (verified)",
         "reqcoon .specify/system-requirements/reqcoon.md SRQ-REQ-024 (implemented)"
@@ -208,18 +221,6 @@
       "detail": "reqflect logs every boundary event (reqcoon_show, reqcoon_report, records_put, outbox_queue) and refusal through cmon-logging for read-only cross-tool inspection in tracehound.",
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001 (implemented)"
-      ]
-    },
-    {
-      "id": "quotapus-rizzstructions",
-      "from": "quotapus",
-      "to": "rizzstructions",
-      "bidirectional": false,
-      "label": "Route optional model-assisted target identification through quotapus's local gateway while keeping subscription keys isolated.",
-      "detail": "When deterministic path signals are ambiguous, rizzstructions sends target identification requests to quotapus over loopback HTTP using only allowed models from quotapus's config, and falls back to deterministic matching whenever quotapus is stopped.",
-      "traces": [
-        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-003 (implemented)",
-        "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-001 (verified)"
       ]
     },
     {

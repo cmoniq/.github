@@ -9,7 +9,7 @@ Security fixes are released for the latest minor version of each published Cmoni
 
 Please report security vulnerabilities privately rather than opening a public GitHub issue.
 
-- Email: **simon@cmoniq.eu**
+- Email: **security@cmoniq.eu**
 - Include the affected package or component, version, reproduction steps, and potential impact.
 - You can expect an initial acknowledgement within **72 hours** and coordinated disclosure once a fix is ready.
 

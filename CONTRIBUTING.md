@@ -12,7 +12,7 @@ The best ways to contribute are:
 
 - **Bug reports:** open a structured GitHub Issue using the Bug Report form. Include the output of `<tool> doctor --json` (redacting any private paths or tokens).
 - **Feature requests & workflow feedback:** open a GitHub Issue or start a topic in GitHub Discussions.
-- **Security issues:** report privately via [SECURITY.md](./SECURITY.md) (**simon@cmoniq.eu**).
+- **Security issues:** report privately via [SECURITY.md](./SECURITY.md) (**security@cmoniq.eu**).
 
 ## Code of Conduct
 
