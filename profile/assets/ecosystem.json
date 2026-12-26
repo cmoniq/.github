@@ -101,8 +101,8 @@
       "from": "rizzstructions",
       "to": "squirrelevant",
       "bidirectional": true,
-      "label": "Preserves context landmarks across compaction while squirrelevant's own hook preserves recall pointers and drops superseded injections.",
-      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes, active requests, landmarks, and open anchors, while squirrelevant's parallel ide-adapter hook preserves bounded active recall pointers and every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
+      "label": "Keeps the active scopes and requests across compaction while squirrelevant's own hook preserves recall pointers and drops superseded injections.",
+      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes and active requests, while squirrelevant's parallel ide-adapter hook preserves bounded active recall pointers and every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
       "traces": [
         "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-066 (implemented)",
         "squirrelevant .specify/system-requirements/squirrelevant.md SRQ-SRT-020 (implemented)",
