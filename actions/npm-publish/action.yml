@@ -1,5 +1,5 @@
 name: Publish Cmoniq npm package (OIDC)
-description: Verify tag/version parity, build standalone, publish to npm via OIDC Trusted Publishing with SLSA provenance, create a GitHub Release from CHANGELOG.md, and run an isolated global-install smoke test.
+description: Verify tag/version parity, build standalone, publish to npm via OIDC Trusted Publishing with SLSA provenance, create a GitHub Release from CHANGELOG.md, run an isolated global-install smoke test, and conditionally publish server.json to the Official MCP Registry via GitHub OIDC.
 
 inputs:
   node-version:
@@ -150,3 +150,69 @@ runs:
 
         npm_config_prefix="$PREFIX" npm_config_cache="${SMOKE_ROOT}/cache" \
           npm uninstall -g "${PKG_NAME}"
+
+    - name: Publish to Official MCP Registry via GitHub OIDC
+      if: ${{ hashFiles('server.json') != '' }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        MCP_PUBLISHER_VERSION="v1.8.44"
+        OS="$(uname -s | tr '[:upper:]' '[:lower:]')"
+        ARCH_RAW="$(uname -m)"
+        case "$ARCH_RAW" in
+          x86_64|amd64) ARCH="amd64" ;;
+          aarch64|arm64) ARCH="arm64" ;;
+          *)
+            echo "ERROR: unsupported runner architecture for mcp-publisher: ${OS}/${ARCH_RAW}" >&2
+            exit 1
+            ;;
+        esac
+        case "${OS}_${ARCH}" in
+          linux_amd64)
+            EXPECTED_SHA256="960236525986bbca8621766bee374a4c10c991293656c4350490ec87633acc0d"
+            ;;
+          linux_arm64)
+            EXPECTED_SHA256="3a92db4f402b160620bca438c2503fd7217451ea495bff7ebbd95f12043f8dfd"
+            ;;
+          *)
+            echo "ERROR: unsupported runner platform for mcp-publisher: ${OS}_${ARCH}" >&2
+            exit 1
+            ;;
+        esac
+
+        node -e '
+          const fs = require("node:fs");
+          const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+          const server = JSON.parse(fs.readFileSync("server.json", "utf8"));
+          if (server.version !== process.env.PKG_VERSION) {
+            console.error(`ERROR: server.json version (${server.version}) does not match package.json version (${process.env.PKG_VERSION})`);
+            process.exit(1);
+          }
+          if (pkg.mcpName !== server.name) {
+            console.error(`ERROR: package.json mcpName (${pkg.mcpName}) does not match server.json name (${server.name})`);
+            process.exit(1);
+          }
+          const npmEntries = (server.packages || []).filter(
+            (p) => p && p.registryType === "npm" && p.identifier === process.env.PKG_NAME,
+          );
+          if (npmEntries.length === 0 || npmEntries.some((p) => p.version !== process.env.PKG_VERSION)) {
+            console.error(`ERROR: server.json npm package entry for ${process.env.PKG_NAME} must match version ${process.env.PKG_VERSION}`);
+            process.exit(1);
+          }
+        '
+
+        MCP_TMP="$(mktemp -d)"
+        trap 'rm -rf "${MCP_TMP}" "${HOME}/.config/mcp-publisher"' EXIT
+        ASSET="mcp-publisher_${OS}_${ARCH}.tar.gz"
+        URL="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/${ASSET}"
+        TARBALL="${MCP_TMP}/${ASSET}"
+        curl -fsSL "$URL" -o "$TARBALL"
+        printf '%s  %s\n' "$EXPECTED_SHA256" "$TARBALL" | sha256sum -c -
+        tar -xzf "$TARBALL" -C "$MCP_TMP" mcp-publisher
+        MCP_BIN="${MCP_TMP}/mcp-publisher"
+        chmod +x "$MCP_BIN"
+
+        "$MCP_BIN" validate server.json
+        "$MCP_BIN" wait-for-npm --timeout 5m server.json
+        "$MCP_BIN" login github-oidc
+        "$MCP_BIN" publish --skip-existing --retry-timeout 4m server.json
