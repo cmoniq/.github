@@ -1,36 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Benchhound">
-  <!-- Centered, sturdier full pointing hound in cool silver-slate & cream coat with clear lifted pointing foreleg & crimson Bench collar -->
-  <!-- Straight horizontal pointing tail -->
-  <path fill="#6D7E91" stroke="#12110E" stroke-width="1.9" stroke-linejoin="round"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="benchhound">
+  <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="6.8" ry="6.8" fill="#ECE3D0" stroke="#2A221B" stroke-width="1.8" />
+  <rect x="2.6" y="2.6" width="26.8" height="26.8" rx="5.5" ry="5.5" fill="none" stroke="#FAF5E8" stroke-width="0.9" />
+  <g transform="translate(2.56 2.56) scale(0.84)">
+    <path fill="#6D7E91" stroke="#2A221B" stroke-width="1.9" stroke-linejoin="round"
     d="M 7.6,14.8 L 2.8,12.6 C 2.5,13.8 2.8,15.4 3.8,16.2 L 8.0,17.8 Z" />
-  <!-- Lifted pointing foreleg extending cleanly forward with clear daylight gap from standing leg -->
-  <path fill="#95A4B4" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
+    <path fill="#95A4B4" stroke="#2A221B" stroke-width="1.85" stroke-linejoin="round"
     d="M 20.2,17.2 L 26.8,18.4 L 25.4,24.0 L 22.4,23.2 L 23.2,20.4 L 19.6,19.8 Z" />
-  <!-- Sturdier sleek pointer torso -->
-  <path fill="#E6ECF1" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+    <path fill="#E6ECF1" stroke="#2A221B" stroke-width="2" stroke-linejoin="round"
     d="M 6.6,14.6 C 9.6,12.6 15.8,12.4 20.4,13.8 C 22.4,14.8 22.6,19.2 20.0,20.6 C 17.0,21.8 13.2,20.8 10.0,20.2 C 7.4,19.6 5.8,17.2 6.6,14.6 Z" />
-  <path fill="#95A4B4"
+    <path fill="#95A4B4"
     d="M 7.8,14.8 C 10.6,13.4 14.6,13.4 17.4,14.4 L 16.0,17.2 C 13.0,17.2 9.8,17.0 7.8,16.2 Z" />
-  <!-- Sturdy near hind leg -->
-  <path fill="#E6ECF1" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
+    <path fill="#E6ECF1" stroke="#2A221B" stroke-width="1.95" stroke-linejoin="round"
     d="M 6.6,16.8 C 9.4,16.6 11.2,18.4 10.4,21.4 L 8.8,24.2 L 9.4,28.2 L 5.2,28.2 C 5.0,26.4 5.8,25.8 6.2,25.6 L 5.4,23.2 L 6.2,19.6 Z" />
-  <!-- Strong foreground standing front leg tucked slightly back for clean silhouette daylight -->
-  <path fill="#E6ECF1" stroke="#12110E" stroke-width="1.95" stroke-linejoin="round"
+    <path fill="#E6ECF1" stroke="#2A221B" stroke-width="1.95" stroke-linejoin="round"
     d="M 15.0,18.8 L 18.8,19.0 L 18.6,28.2 L 14.6,28.2 C 14.6,26.4 15.4,26.0 15.8,25.8 Z" />
-  <!-- Bold crimson Bench collar -->
-  <path fill="#E05252" stroke="#12110E" stroke-width="1.7" stroke-linejoin="round"
+    <path fill="#E05252" stroke="#2A221B" stroke-width="1.7" stroke-linejoin="round"
     d="M 14.6,11.0 L 20.8,12.8 L 20.0,15.8 L 13.8,14.0 Z" />
-  <!-- Forward-extended pointer head -->
-  <path fill="#ECE8E0" stroke="#12110E" stroke-width="2" stroke-linejoin="round"
+    <path fill="#ECE8E0" stroke="#2A221B" stroke-width="2" stroke-linejoin="round"
     d="M 13.4,9.0 C 14.0,4.2 18.2,3.4 21.8,5.2 L 28.2,7.2 C 29.2,8.2 28.8,11.8 26.6,12.8 L 20.8,14.0 C 17.0,14.4 13.2,12.4 13.4,9.0 Z" />
-  <path fill="#F7F4EE"
+    <path fill="#F7F4EE"
     d="M 21.6,8.4 L 27.4,8.6 L 26.4,11.8 L 21.0,12.6 Z" />
-  <!-- Deep slate floppy ear -->
-  <path fill="#45586C" stroke="#12110E" stroke-width="1.85" stroke-linejoin="round"
+    <path fill="#45586C" stroke="#2A221B" stroke-width="1.85" stroke-linejoin="round"
     d="M 13.4,6.4 C 15.2,6.0 17.2,7.4 17.0,9.8 L 15.4,16.4 C 14.0,17.2 12.0,16.4 11.8,14.2 Z" />
-  <!-- Focused eye + brow + nose -->
-  <circle fill="#1F1D1A" cx="21.0" cy="8.2" r="1.65" />
-  <circle fill="#F4F0E8" cx="21.5" cy="7.6" r="0.6" />
-  <line x1="18.8" y1="6.0" x2="23.0" y2="6.6" stroke="#12110E" stroke-width="1.55" stroke-linecap="round" />
-  <polygon fill="#12110E" points="26.6,7.2 29.0,7.8 27.8,10.0" />
+    <circle fill="#1F1D1A" cx="21.0" cy="8.2" r="1.65" />
+    <circle fill="#F4F0E8" cx="21.5" cy="7.6" r="0.6" />
+    <line x1="18.8" y1="6.0" x2="23.0" y2="6.6" stroke="#2A221B" stroke-width="1.55" stroke-linecap="round" />
+    <polygon fill="#2A221B" points="26.6,7.2 29.0,7.8 27.8,10.0" />
+  </g>
 </svg>
