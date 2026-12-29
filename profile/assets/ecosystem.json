@@ -89,10 +89,10 @@
       "from": "rizzstructions",
       "to": "rattorney",
       "bidirectional": true,
-      "label": "Deliver rattorney's config-aware rizzplay and enforce task-focus abilities automatically in your IDE.",
-      "detail": "rizzstructions refreshes rattorney's compiled rizzplay through rattorney's push hook whenever rattorney's config changes, serves request-contract instructions by phase, and binds active task focus profiles without standalone skill duplication.",
+      "label": "rattorney tells rizzstructions what you asked for and which step is open, so the rules match the work.",
+      "detail": "rattorney shares the open request and the active step. rizzstructions picks the matching rules and also delivers the guide of rattorney.",
       "traces": [
-        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-072, SRQ-RIZ-074, SRQ-RIZ-076 (implemented)",
+        "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-072, SRQ-RIZ-076 (implemented)",
         "rattorney .specify/system-requirements/rattorney.md SRQ-RAT-182 (implemented)"
       ]
     },
@@ -100,25 +100,23 @@
       "id": "rizzstructions-squirrelevant",
       "from": "rizzstructions",
       "to": "squirrelevant",
-      "bidirectional": true,
-      "label": "Keeps the active scopes and requests across compaction while squirrelevant's own hook preserves recall pointers and drops superseded injections.",
-      "detail": "On compaction.before, rizzstructions emits one preservation directive naming active scopes and active requests, while squirrelevant's parallel ide-adapter hook preserves bounded active recall pointers and every injected prompt carries an origin mark so squirrelevant cuts older copies cleanly.",
+      "bidirectional": false,
+      "label": "When a long chat is summarised, your agent keeps the open requests and can still recall what squirrelevant cut.",
+      "detail": "Before the chat is summarised, rizzstructions names the open requests and squirrelevant names the most recent cuts. Both lists go into the summary.",
       "traces": [
         "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-066 (implemented)",
-        "squirrelevant .specify/system-requirements/squirrelevant.md SRQ-SRT-020 (implemented)",
-        "squirrelevant .specify/context.md section rules rizzstructions.skill, .reminder, .handbook, .manual, .domain, .instruction (implemented)"
+        "squirrelevant .specify/system-requirements/squirrelevant.md SRQ-SRT-020 (implemented)"
       ]
     },
     {
       "id": "rizzstructions-tracehound",
       "from": "rizzstructions",
       "to": "tracehound",
-      "bidirectional": true,
-      "label": "Inspect every rule, handbook, and skill delivery event in one read-only cross-tool session timeline.",
-      "detail": "rizzstructions logs structured cmon_session and cmon_trace records via cmon-logging so tracehound can trace why each prompt fired alongside sibling tool events.",
+      "bidirectional": false,
+      "label": "See which rule your agent got and why.",
+      "detail": "rizzstructions logs every rule handed to your agent, with the reason. tracehound shows the entries next to those of the other tools.",
       "traces": [
-        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-006 (implemented)",
-        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-006 (implemented)"
+        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-006 (implemented)"
       ]
     },
     {
@@ -126,23 +124,11 @@
       "from": "rizzstructions",
       "to": "quotapus",
       "bidirectional": true,
-      "label": "Deliver dismissible in-chat subscription-switch nudges from quotapus's live quota advice and route optional target identification through quotapus's local gateway.",
-      "detail": "quotapus pushes ranked subscription pools and active dismissals to rizzstructions' machine-wide state (POST /state, namespace: quota-advice) so rizzstructions emits low-noise switch nudges across OpenCode, Claude Code, Codex, and Antigravity, while rizzstructions optionally routes ambiguous target identification through quotapus's loopback gateway.",
+      "label": "When the project of a request is unclear, rizzstructions can ask a model through quotapus.",
+      "detail": "When the files and the request don't show which project is meant, rizzstructions asks a model through quotapus. Without an answer, rizzstructions decides alone.",
       "traces": [
         "rizzstructions .specify/system-requirements/rizzstructions.md SRQ-RIZ-042, SRQ-RIZ-079 (verified)",
         "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-001, SRQ-QTP-025 (verified)"
-      ]
-    },
-    {
-      "id": "rattorney-squirrelevant",
-      "from": "rattorney",
-      "to": "squirrelevant",
-      "bidirectional": true,
-      "label": "Re-read task snapshots drop out: only the latest view of each task stays in context.",
-      "detail": "Every rattorney task command (create, show, edit, update) prints the task as a marked section. When squirrelevant runs alongside rattorney, superseded reads of the same task are cut from long sessions while staying recallable by ID.",
-      "traces": [
-        "rattorney .specify/context.md rattorney.task (implemented)",
-        "squirrelevant .specify/context.md section rule rattorney.task (implemented)"
       ]
     },
     {
@@ -150,8 +136,8 @@
       "from": "rattorney",
       "to": "reqcoon",
       "bidirectional": true,
-      "label": "Tracked writes bind to live workspace requirements — missing project lookups or stale requirement text are caught before code changes land.",
-      "detail": "In workspaces with reqcoon projects, rattorney accepts readings freely (refusing only stale inherited contexts) and enforces requirement coverage at detected write time on tracked implementation and specification paths per project, naming manifest-linked SRQ ids and exact reqcoon commands on refusal.",
+      "label": "Your agent has to know the current requirements of a project before changing the project's code.",
+      "detail": "Before your agent changes a project's code, rattorney checks that your agent has read the current requirements in reqcoon. If not, rattorney stops the change and names the command to run.",
       "traces": [
         "rattorney .specify/system-requirements/rattorney.md SRQ-RAT-187, SRQ-RAT-188 (verified)",
         "reqcoon .specify/system-requirements/reqcoon.md SRQ-REQ-024 (implemented)"
@@ -162,8 +148,8 @@
       "from": "tracehound",
       "to": "rattorney",
       "bidirectional": false,
-      "label": "Correlate request contracts, readings, and validations alongside log archives in one read-only session query.",
-      "detail": "When you pass --siblings to tracehound session, tracehound invokes rattorney request status read-only under a 5-second timeout and attaches its JSON lane without opening rattorney's database.",
+      "label": "See what you asked for and what was checked, next to the log of the same session.",
+      "detail": "With `--siblings`, tracehound asks rattorney for the state of the requests and shows the answer next to the log. tracehound never opens the database of rattorney.",
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-004 (implemented)"
       ]
@@ -173,43 +159,21 @@
       "from": "tracehound",
       "to": "squirrelevant",
       "bidirectional": false,
-      "label": "Inspect proxy health, cache hits, and pruning telemetry alongside every agent session.",
-      "detail": "tracehound reads squirrelevant's cmon-logging archives, aggregates cache and cut metrics in export-diagnostics --anonymized, and queries squirrelevant doctor --json as a read-only sibling lane.",
+      "label": "See how much squirrelevant cut and how often the cache helped.",
+      "detail": "squirrelevant logs every cut and every use of the cache. tracehound adds up the numbers.",
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-004, SRQ-TRH-005 (implemented)"
       ]
     },
     {
-      "id": "reqcoon-reqflect",
-      "from": "reqcoon",
-      "to": "reqflect",
-      "bidirectional": true,
-      "label": "Surface governing requirements inline inside CLIs, HTTP routes, and web UIs — and route human reviews and wording proposals back to reqcoon.",
-      "detail": "reqflect fetches requirement chains from reqcoon and hands human requirement reviews, alignment reviews, and change proposals back to reqcoon's records service or durable local outbox.",
+      "id": "reqflect-reqcoon",
+      "from": "reqflect",
+      "to": "reqcoon",
+      "bidirectional": false,
+      "label": "reqcoon supplies the requirements that reqflect shows, and keeps your reviews and proposals. When the records service is offline, reviews and proposals wait and are handed over later.",
+      "detail": "reqflect stores no requirements. reqflect reads the requirements from reqcoon and hands your reviews and proposals to reqcoon.",
       "traces": [
         "reqflect .specify/system-requirements/reqflect.md SRQ-RFL-005, SRQ-RFL-008, SRQ-RFL-012 (implemented)"
-      ]
-    },
-    {
-      "id": "reqcoon-tracehound",
-      "from": "reqcoon",
-      "to": "tracehound",
-      "bidirectional": false,
-      "label": "Inspect reqcoon and reqcoon-records run archives read-only alongside sibling tools in one timeline.",
-      "detail": "reqcoon logs every command, Cockpit request, bridge call, and records boundary through cmon-logging so tracehound can inspect warnings, refusals, and session timelines without touching reqcoon's SQLite store.",
-      "traces": [
-        "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001, SRQ-TRH-004 (implemented)"
-      ]
-    },
-    {
-      "id": "reqflect-rattorney",
-      "from": "reqflect",
-      "to": "rattorney",
-      "bidirectional": false,
-      "label": "Embed the reqflect HTTP handler and web overlay inside rattorney's UI to inspect and review governing requirements in place.",
-      "detail": "reqflect's transport-agnostic HTTP handler mounts cleanly under any host prefix without disturbing non-reqflect routes, exposing X-Reqflect-Srqs headers and the reqflect-srq overlay chip.",
-      "traces": [
-        "reqflect .specify/system-requirements/reqflect.md SRQ-RFL-003 (implemented)"
       ]
     },
     {
@@ -217,8 +181,8 @@
       "from": "reqflect",
       "to": "tracehound",
       "bidirectional": false,
-      "label": "Inspect reqflect lookup, records-delivery, and outbox-queue archives read-only.",
-      "detail": "reqflect logs every boundary event (reqcoon_show, reqcoon_report, records_put, outbox_queue) and refusal through cmon-logging for read-only cross-tool inspection in tracehound.",
+      "label": "See what reqflect looked up and whether your reviews arrived.",
+      "detail": "reqflect logs every lookup, every review handed over and every refusal. tracehound reads the log.",
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001 (implemented)"
       ]
@@ -228,8 +192,8 @@
       "from": "quotapus",
       "to": "tracehound",
       "bidirectional": false,
-      "label": "Inspect every quotapus call outcome, refusal, and config reload archive read-only alongside sibling tools in one timeline.",
-      "detail": "quotapus writes structured cmon-logging archives (quotapus.call.answered, quotapus.call.refused, quotapus.call.failed) with caller, model, tokens, status, reason, and duration so tracehound can inspect usage and failures without reading keys.",
+      "label": "See every model call: which tool made the call, how long the call took and why a call was refused.",
+      "detail": "quotapus logs every model call with the caller, the model, the duration and the reason of a refusal. tracehound reads the log and never sees your keys.",
       "traces": [
         "tracehound .specify/system-requirements/tracehound.md SRQ-TRH-001 (implemented)",
         "quotapus .specify/system-requirements/quotapus.md SRQ-QTP-006 (verified)"
